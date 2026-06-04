@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Encryption Key
+secret.key
+
+# Logs
+logs/*.log
+
+# Chat History
+chat_history/*.txt
+
+# Exported Chats
+exports/*.txt
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
